@@ -1,0 +1,1 @@
+![Project Dependencies](https://github.com/c0dec4mper/icarus/blob/master/Icarus/dependencies.png)
